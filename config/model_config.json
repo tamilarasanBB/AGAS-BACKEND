@@ -1,0 +1,1724 @@
+{
+    "app_registration": {
+        "app_name": "master"
+    },
+    "model_registrations": [
+        {
+            "app_name": "master",
+            "model_name": "MachineName",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PostEquipPreparationMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PostEquipPreparation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "TemporaryAccessMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+    
+        {
+            "app_name": "master",
+            "model_name": "ClinicalDepartment",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "HospitalMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "BedMasterMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CoPayMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BillingGroup",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "OTMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceDepartment",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceSubDepartment",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "RoomNumberMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "WingMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "TariffMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "GenderMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BloodMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodComponentsDaysChoices",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "GroupMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "LocationMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "Designation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DietTypeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "TitleMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CountryMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "DonorTypeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DepartmentMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "HRShiftMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "LeaveMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "incident_management",
+            "model_name": "IncidentTypeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PaymentMode",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "incident_management",
+            "model_name": "ContributingFactorsMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "InventoryItemMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BedCharge",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ScheduleMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "MaritalStatusMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ReferredByMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "RelationMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "VisitTypeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceCategory",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceSubCategory",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PermanentAccessMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "AccessSite",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysisStatusMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ClosingAttendent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CompletionStatusMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysisShiftMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialyzerRatingMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BruitThrill",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysisAccessMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysisDuration",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PrimaryDialysisTheropist",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "SecondryDialysisTheropist",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "AssetType",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "AccessSiteInfection",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "SessionNote",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "TemporaryAccess",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "IsoUf",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysateType",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "NeedleType",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "Dialyzer",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "Rating",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "Anticoagulation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "HeparinType",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PreEquipPreparationMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "FrequencyMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysisDayMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "WeeklyFrequency",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DialysisMembraneMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "WardName",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "NursingStationCounter",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "SurgicalSafetyChecklistIdentityChoices",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "BedAllotments",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "FloorMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BillingGroupTariffLink",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodComponent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodComponentsMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BranchMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CannulationNurse",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CompanySetting",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "LocationLogoMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "TPAMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "ChecklistComplaintsMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "diet",
+            "model_name": "DietFoods",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "StateMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "TrainingEvaluation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeeDetail",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "incident_management",
+            "model_name": "IncidentCreationForm",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "medical_equipment",
+            "model_name": "MaintenanceDetails",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "RISReport",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "RoomMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "ComponentSeparationParent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "ComponentSeparationChild",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "ComponentTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DoctorTable",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ReportSetting",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DistrictMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeeAttendance",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeeBankDetail",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeeLeaves",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeePaymentDetail",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeePermission",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "EmployeeSalaryStructure",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "ShiftAssign",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "UploadDocument",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "incident_management",
+            "model_name": "InvestigationForm",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "OpdPackageMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "OpdPackageService",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ProfileMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "RadiologyTemplateMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceTest",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "AdmissionWardType",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "MRDRackMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "AvailableDayScheduleMasterTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "appointment",
+            "model_name": "BookedAppointments",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "qms",
+            "model_name": "CentralisedAdminView",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "doctor_accounting",
+            "model_name": "DoctorAccounting",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DoctorScheduleTable",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "OPDoctors",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "qms",
+            "model_name": "ReplicatedTokenMasterConf",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "qms",
+            "model_name": "TokenCreationDone",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "qms",
+            "model_name": "TokenMasterConf",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CityMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "OpdPackageServiceMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "OpdPackageServiceTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "LabTemplateMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ProfileService",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "AdmissionWardCate",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "AdmissionWardCategory",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "appointment",
+            "model_name": "AppointmentPrescription",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "BirthRegistrations",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "CorporateMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "DeathRegistrations",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "DonorRegistrations",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BedMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "IpdPackageMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ProfileChargeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "RoomDefination",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ServiceChargeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BillingGroupCorporateMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "PatientsRegistrationsAllInOne",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "DonorVisit",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "IpdPackageMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "IpdPackageSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "IpdPackageTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "AdmissionInfos",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "EstimateBillMains",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "EstimateBillSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "EstimateBillTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "ExternalBloodRequest",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "appointment",
+            "model_name": "FileRequestMRD",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "NursingNotesSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "PatientBarCode",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "PatientVisitMains",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "qms",
+            "model_name": "TokenCreations",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodDiscard",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodStock",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "CollectBloodEntry",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "CollectPlateletEntry",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "ComponentsStock",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "DonorResultDetail",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "AdmissionStatus",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "AdmittedOTBooking",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "BedTransfer",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodRequestWard",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "ConsultationMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "ConsultationTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "diet",
+            "model_name": "DoctorPrescription",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "DoctorTransfer",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "FileRequest",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "FileRequestMRDComplaints",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "diet",
+            "model_name": "FoodChart",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "InsurancePaymentDetailMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "InvestigationMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "InvestigationTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "IpdAdvancdPay",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "IpdAdvancedPay",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "IPDBillingMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "IPDBillingTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "MedicationMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "MedicationTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "ProcedureMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "ProcedureTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "SurgicalSafetyChecklist",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "ExternalBloodIssue",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "ChecklistParent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "AddDrugsDialysis",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "Advice",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "CaseSummery",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "ChemotherapyTreatmentSheet",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "ChemotherapyTreatmentSheetSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "ConsentChemotherapy",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "ConsentKidneyDialysis",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "DentalTreatmentDetailsMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "Diagnosis",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "DoctorNotes",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "EmrInfo",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "Examination",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "History",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "InformedConsent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "IntraDialysisPerHourInput",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "InvestigationProcedure",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "InvestigationProcedureTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "MedicalCertificates",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "NursingNotes",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "OpdBillingMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "OpdBillingTemper",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "PatientAllergy",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "PatientFeedback",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "PatientImmunization",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PermanentAccess",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PostDialysisDetails",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PostDialysisDischargeSheet",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PreDialysisAssessment",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PreDialysisDetails",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PreEquipPreparationPreDialysis",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "PreMedicineMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "PreProceduralChecklist",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "PrescriptionDialysis",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "PresentingComplaint",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "ReferralForm",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "ReferralNotes",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "TriageInfo",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "qms",
+            "model_name": "SlipCreation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "ClinicalNotes",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "ConsultantNotes",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "NurseNotes",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "PostAnaesthesiaMonitoringRecordsheet",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "PreOperating",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodIssueMain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "InternalBloodIssue",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "IpdBillingPayDetail",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "in_patient",
+            "model_name": "IPDBillingSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "IPDInsuranceChecklistParent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "ChecklistChild",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "mrd",
+            "model_name": "FileLocation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "DentalTreatmentDetailsSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "EmrInfoRecord",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "InvestigationProcedureSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "CancelBillRemark",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "doctor_accounting",
+            "model_name": "DoctorAccountingTemp",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "InsuranceChecklistParent",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "InsuranceRaisingQueries",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "LabPendingInvestigation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "OPDBillDiscountRemark",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "OpdBillingSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "OpdPayment",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "PendingInvestigationIPD",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "PendingInvestigationmain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "RISPendingInvestigationmain",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "SampleCollected",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "SampleCollectedIPD",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "VitalSign",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "clinical_management",
+            "model_name": "PreMedicineSub",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "LabResultEntry",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "LabSampleCollected",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "InsurancePaymentBillDetail",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "appointment",
+            "model_name": "AvailabilityIntradayScheduleMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "HolidayMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "WardType",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "InsuranceCheckListMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "SampleCollection",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ShiftMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "DiagnosisMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "medical_equipment",
+            "model_name": "UnplannedMaintenance",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BedLocation",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "ot",
+            "model_name": "OPNurse",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "ProlongedBleedingAtPuncturedSites",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "LabResultEntryRecords",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "blood_bank",
+            "model_name": "BloodServiceMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "PAPSMEAR",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "BankMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "MostCommonDocumentTypeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "medical_equipment",
+            "model_name": "PreventMaintenance",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "IPDInsuranceChecklistChild",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "VolumeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "nephrology",
+            "model_name": "IntraDialysis",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "insurance_claim",
+            "model_name": "InsuranceChecklistChild",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "medical_equipment",
+            "model_name": "ValidationCalibration",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "laboratory",
+            "model_name": "ValidationRecord",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "hr",
+            "model_name": "FileTitleMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "InsDocument",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "PatientTypeMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "SampleMaster",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "master",
+            "model_name": "WardCategory",
+            "self_authorized": true,
+            "same_user_authorized": false
+        },
+        {
+            "app_name": "registration",
+            "model_name": "OpdBillingTemper",
+            "self_authorized": true,
+            "same_user_authorized": false
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+from django.urls import path
+from Procurement.views import *
+from Procurement.masters import *
+
+urlpatterns = [
+    path('suppliercreate/', SupplierRegistrationListCreateView.as_view(), name='supplier-create'),
+    path('suppliers/<pk>/', SupplierRegistrationView.as_view(), name='supplier-detail'),
+    path('storecreate/', StoreRegistrationCreateView.as_view(), name='store-create'),
+    path('stores/<pk>/', StoreRegistrationUpdateView.as_view(), name='stores-detail'),
+    path('itemcategorycreate/', ItemCategoryMastersCreateView.as_view(), name='itemcategory-create'),
+    path('itemcategory/<pk>/', ItemCategoryMastersUpdateView.as_view(), name='itemcategory-detail'),
+    path('itemsubcategorycreate/', ItemsubcategoryMastersCreateView.as_view(), name='itemsubcategory-create'),
+    path('itemsubcategory/<pk>/', ItemsubcategoryMastersUpdateView.as_view(), name='itemsubcategory-detail'),
+    path('genericcreate/', GenericMastersCreateView.as_view(), name='generic-create'),
+    path('generic/<pk>/', GenericMastersUpdateView.as_view(), name='generic-detail'),
+    path('unitcreate/', UnitMastersCreateView.as_view(), name='unit-create'),
+    path('unitmaster/<pk>/', UnitMastersUpdateView.as_view(), name='unitmaster-detail'),
+    path('itemmastercreate/', ItemMasterCreateView.as_view(), name='itemmaster-create'),
+    path('itemmastermaster/<pk>/', ItemMasterUpdateView.as_view(), name='itemmastermaster-detail'),
+    path('itemmappingcreate/', ItemMappingCreateView.as_view(), name='itemmapping-create'),
+    path('itemmapping/<pk>/', ItemMappingUpdateView.as_view(), name='itemmapping-detail'),
+    path('itempackagecreate/', ItemPackagesCreateView.as_view(), name='itempackage-create'),
+    path('itempackage/<pk>/', ItemPackagesUpdateView.as_view(), name='itempackage-detail'),
+
+    path('purchaseordercreate/', PurchaseOrderListCreateView.as_view(), name='purchaseordercreate'),
+    path('purchaseorder/<pk>/', PurchaseOrderView.as_view(), name='purchaseorder'),
+    path('purchaseorderitem/', PurchaseOrderItemListCreateView.as_view(), name='purchaseorderitem'),
+    path('purchaseorderitemview/<pk>/', PurchaseOrderItemView.as_view(), name='purchaseorderitemview'), 
+    path('getpoitems/<pk>/', GetPurchaseOrderItemView.as_view(), name='getpoitems'),
+    path('purchaseorders/<int:pk>/', UpdatePurchaseOrderStatusView.as_view(), name="purchaseordersS"),
+    path('goodsreceivedcreate/', GoodsReceivedAPI.as_view(), name='goodsreceivedcreate'),
+    path('getitemdetails/<int:pk>/', GoodsReceivedView.as_view(), name="getitemdetails"),
+    path('goodsreceiveditemcreate/', GoodsReceivedItemAPI.as_view(), name='goodsreceiveditemcreate'),
+    path('createinvoice/', PurchaseInvoiceAPI.as_view(), name='createinvoice'),
+    path('updateinvoice/<int:pk>/', PurchaseInvoiceAPIView.as_view(), name="updateinvoice"),
+    path('createpayment/', PaymentAPI.as_view(), name='createpayment'),
+    path('getinvoicepayment/<int:pk>/', GetInvoicePaymentAPI.as_view(), name="getinvoicepayment"),
+    path('getoverallinventary/', GetOverallInventaryAPI.as_view(), name='getoverallinventary'),
+    path('getbatchwiseinventary/', GetBatchwiseInventaryAPI.as_view(), name='getbatchwiseinventary'),
+    path('getgrnitem/<int:pk>/', GetGoodsReceivedItem.as_view(), name="getgrnitem"),
+    path('stockrequest/', StockRequestCreateView.as_view(), name='stock-request'),
+    path('stockrequestview/<pk>/', StockRequestView.as_view(), name='stockrequest-view'),
+    path('stockrequestitem/', StockRequestItemListCreateView.as_view(), name='stockrequestitem'),
+    path('stockrequestitemview/<pk>/', StockRequestItemView.as_view(), name='stockrequestitemview'),
+    path('getsritems/<pk>/', GetStockRequestItemView.as_view(), name='getsritems'),
+    path('getbatchitems/<pk>/', GetBatchAvailablesView.as_view(), name='getbatchitems'),
+    path('directtransfertemp/', DirectTransferTempAPI.as_view(), name='directtransfertemp'),
+    path('deletingadded/<pk>/', DirectTransferTempUpdateAPI.as_view(), name='deletingadded'),
+    path('stocktransfer/', DirectStockTransferAPI.as_view(), name='stocktransfer'),
+    path('stocktransfer1/', StockTransferAPI.as_view(), name='stocktransfer1'),
+    path('stocktransferview/<pk>/', StockTransferViewAPI.as_view(), name='stocktransferview'),
+    path('stocktransferitemcreate/', StockTransferItemAPI.as_view(), name='stocktransferitemcreate'),
+    path('gettransferitems/<pk>/', GetTransferedItems.as_view(), name='gettransferitems'),
+    path('getreceiveditems/<pk>/', StoreReceivedUpdates.as_view(), name='getreceiveditems'),
+    path('getiteminventary/', GetItemsInventaryDetails.as_view(), name='getiteminventary'),
+    path('pharmacysaleitemtem/', PharmacysaleItemTempAPI.as_view(), name='pharmacysaleitemtem'),
+    path('pharmacysale/', PharmacysaleAPI.as_view(), name='pharmacysale'),
+    path('stockreturntempcreate/', StockReturnTempAPI.as_view(), name='stockreturntempcreate'),
+    path('deletingreturned_item/<pk>/', StockReturnTempUpdateAPI.as_view(), name='deletingreturned_item'),
+    path('stockreturntosupplier/', StockReturnAPI.as_view(), name='stockreturntosupplier'),
+    path('stockreturntosupplierview/<pk>/', StockReturnViewAPI.as_view(), name='stockreturntosupplierview'),
+    path('getreturneditems/<pk>/', GetReturnedItems.as_view(), name='getreturneditems'),
+    path('pharmacysalepaymentAPI/', PharmacysalePaymentAPI.as_view(), name='pharmacysalepaymentAPI'),
+    path('pendingsales/', PendingSalesPaymentViewAPI.as_view(), name='pendingsales'),
+    path('getsalesinvoice/<pk>/', GetSalesInvoiceAPI.as_view(), name='getsalesinvoice'),
+
+
+
+
+
+]
+
